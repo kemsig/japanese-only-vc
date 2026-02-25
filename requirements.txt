@@ -1,0 +1,12 @@
+discord.py[voice]
+discord-ext-voice-recv
+torch
+torchaudio
+transformers
+accelerate
+silero-vad
+numpy
+PyNaCl
+soundfile
+gTTS
+python-dotenv
