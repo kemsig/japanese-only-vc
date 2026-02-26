@@ -21,8 +21,8 @@ A Discord bot that monitors a voice channel in real-time and disconnects any use
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/jpkickbot.git
-   cd jpkickbot
+   git clone https://github.com/kemsig/japanese-only-vc.git
+   cd japanese-only-vc
    ```
 
 2. **Set up a virtual environment**:
