@@ -1,6 +1,6 @@
 # Japanese-Only Discord Voice Bot
 
-A Discord bot that monitors a voice channel in real-time and disconnects any user who fails to speak Japanese.
+A Discord bot that monitors a voice channel in real-time and disconnects any user who fails to speak Japanese. P.S. This was [Roy Lee's](https://www.linkedin.com/in/royhjlee/) idea.
 
 ## Features
 
